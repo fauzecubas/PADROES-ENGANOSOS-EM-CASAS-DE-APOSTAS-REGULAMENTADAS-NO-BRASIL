@@ -11,20 +11,21 @@ as dez de maior receita (GGR projetado para 2025).
 | Aba | Conteúdo |
 |---|---|
 | 1º Template - Investigação | Template I: uma linha por casa, com os 29 campos da jornada do apostador (a linha 2 traz "O que registra" de cada campo). |
-| 2º Template - Padrões Obscuros | Template II: uma linha por casa e por padrão (10 casas × 14 padrões), com a ocorrência, as instâncias, a natureza de cada uma e a evidência. A linha "Casa de Exemplo" mostra o preenchimento e não entra nas contagens. |
+| 2º Template - Padrões Obscuros | Template II: uma linha por casa e por padrão (10 casas × 15 padrões), com a ocorrência, as instâncias, a natureza de cada uma e a evidência. A linha "Casa de Exemplo" mostra o preenchimento e não entra nas contagens. |
 | 3º - Dados Numéricos | Contagens de ocorrências e de instâncias por casa, padrão e categoria; matriz casa × padrão; dicionário de instâncias; cliques por ação. |
 | 4º - Análise por Natureza | Instâncias por natureza (contexto da interface), cruzadas com a categoria do catálogo e com a casa. |
 
 ## Definições
 
-- **Ocorrência:** um "Sim" na coluna "Ocorre?" do Template II (padrão presente em uma casa). Total: 60.
-- **Instância:** cada item numerado na coluna "Instâncias" do Template II (manifestação concreta do padrão). Total: 89.
+- **Ocorrência:** um "Sim" na coluna "Ocorre?" do Template II (padrão presente em uma casa). Total: 65.
+- **Instância:** cada item numerado na coluna "Instâncias" do Template II (manifestação concreta do padrão). Total: 94.
 - **Natureza:** contexto da interface em que a instância aparece.
 
 ## Coleta
 
 Inspeção manual da interface web em celular (jul.–set. de 2026), como visitante e depois com conta própria.
-As abas 3 e 4 são calculadas por fórmulas a partir das abas 1 e 2.
+As abas 3 e 4 resumem as abas 1 e 2. Os valores em preto são fórmulas e se atualizam sozinhos; os valores em azul
+foram contados a partir do texto das abas 1 e 2 e não se atualizam sozinhos.
 
 ## Evidências
 
